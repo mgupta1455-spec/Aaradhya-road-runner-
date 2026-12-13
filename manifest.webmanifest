@@ -1,0 +1,15 @@
+{
+  "name": "Neon Road Rush",
+  "short_name": "Road Rush",
+  "description": "Arcade highway dodger. Dodge traffic, grab power-ups, unlock cars.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#07051a",
+  "theme_color": "#0b0820",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
